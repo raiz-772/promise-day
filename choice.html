@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Will You? 💖</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg">
+
+<div class="card">
+  <h1>Will You Accept My Promise? 💍</h1>
+
+  <div class="buttons">
+    <a href="yes.html" class="btn yes">Yes ❤️</a>
+    <button class="btn no" onclick="moveNo()">No 😢</button>
+  </div>
+</div>
+
+<script>
+function moveNo() {
+  const btn = document.querySelector('.no');
+  btn.style.position = "absolute";
+  btn.style.left = Math.random() * 80 + "%";
+  btn.style.top = Math.random() * 80 + "%";
+}
+</script>
+<div class="hearts"></div>
+<script src="hearts.js"></script>
+
+
+</body>
+</html>

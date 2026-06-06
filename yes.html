@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Forever ❤️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg">
+
+<div class="card">
+  <h1>You Said YES! 🎉❤️</h1>
+
+  <p>
+    This promise is sealed with love 💖<br>
+    You are my today, my tomorrow, my forever Bujji 🌹
+  </p>
+
+  <p class="heart">💞 💞 💞</p>
+</div>
+<div class="hearts"></div>
+<script src="hearts.js"></script>
+
+<canvas id="confetti"></canvas>
+<script src="confetti.js"></script>
+
+<div class="slideshow-container">
+  <img src="img src-1.jpg" class="slide active">
+  <img src="img src-2.jpg" class="slide">
+  <img src="img src-3.jpg" class="slide">
+</div>
+
+<script>
+let slides = document.querySelectorAll(".slide");
+let index = 0;
+
+setInterval(() => {
+  slides[index].classList.remove("active");
+  index = (index + 1) % slides.length;
+  slides[index].classList.add("active");
+}, 2500);
+</script>
+
+
+
+
+</body>
+</html>
